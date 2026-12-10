@@ -44,7 +44,7 @@ dependencies:
   # Network connectivity detection
   connectivity_plus: ^7.3.2
   network_info_plus: ^8.2.2
-  permission_handler: ^13.0.2
+  permission_handler: ^13.1.1
 
   # System tray/menu bar support
   tray_manager: ^0.8.2
