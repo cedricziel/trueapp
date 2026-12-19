@@ -28,7 +28,7 @@ dependencies:
   sqlite3: ^3.8.0
 
   # State management
-  provider: ^6.1.5+1
+  provider: ^6.1.6
 
   # Utilities
   equatable: ^3.0.0
